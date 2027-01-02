@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.1] - 2027-01-02
+
+### Security
+- Upgraded `webpack-dev-server` and added overrides for vulnerable transitive dependencies (#15).
+
 ## [2.0.0] - 2026-12-17
 
 ### Added
