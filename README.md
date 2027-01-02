@@ -29,6 +29,11 @@ npx ostro-mix --production
 npx ostro-mix watch
 ```
 
+## Documentation
+
+Full guides and API references live at **[https://ostrojs.com/docs/2.x/mix](https://ostrojs.com/docs/2.x/mix)**.
+To improve or report documentation issues, open a PR on **[ostrojs/docs](https://github.com/ostrojs/docs)**.
+
 ## License
 
 Ostro Mix is open-sourced software licensed under the [MIT license](LICENSE.md).
